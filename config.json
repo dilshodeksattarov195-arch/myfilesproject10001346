@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailptringify",
+        "uuid": 6178140,
+        "checksum": "vo2aro"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "production"
+    }
+}
